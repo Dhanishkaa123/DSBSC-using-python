@@ -46,7 +46,8 @@ Output Graph
 
 Tablular Column
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/4dfc0417-0c08-4b3c-9c31-81a460097f3f" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/8184ee6b-041b-4d21-b725-7ac8e13a647c" />
+
 
 Result
 
